@@ -1,0 +1,140 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden; /* Quan trọng - chống rung */
+}
+
+/* Body */
+body {
+  background: linear-gradient(135deg, #b30000, #ff4d4d, #ff9999);
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff4f4;
+}
+
+/* Glassmorphism container */
+.container {
+  z-index: 2;
+  width: 600px;          /* Cố định width ổn định */
+  max-width: 90%;        /* Co lại đẹp trên mobile */
+  padding: 30px;
+  background: rgba(255, 230, 230, 0.18);
+  border-radius: 25px;
+  box-shadow: 0 4px 40px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(12px);
+  animation: fadeIn 1.5s ease;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  overflow: hidden;      /* Chặn leak */
+}
+
+/* Titles */
+.title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #ffeaea;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  font-weight: 300;
+  margin-bottom: 25px;
+  color: #ffecec;
+}
+
+/* Buttons */
+button {
+  background: #ffcccc;
+  border: none;
+  padding: 15px 35px;
+  font-size: 1.1rem;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #660000;
+  font-weight: bold;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 10px rgba(255, 180, 180, 0.4);
+}
+
+button:hover {
+  transform: scale(1.06);
+  background: #ffe5e5;
+}
+
+/* Wish Card */
+#wish-card {
+  margin-top: 30px;
+  background: rgba(255, 240, 240, 0.25);
+  padding: 25px;
+  border-radius: 18px;
+  animation: slideUp 0.8s ease;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  overflow: hidden;  /* tránh tràn */
+}
+
+#wish-message {
+  font-size: 1.3rem;
+  margin: 18px 0;
+  line-height: 1.5;
+  color: #fffdfd;
+}
+
+/* Hidden */
+.hidden {
+  display: none;
+}
+
+/* Keyframes */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Fix confetti */
+canvas#confetti {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;      /* Không dùng vw để tránh scale sai */
+  height: 100%;     /* Không dùng vh */
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Ngăn toàn bộ scroll ngang toàn trang */
+html, body {
+  overflow-x: hidden !important;
+}
+
+/* Style chuẩn cho hoa rơi - ngăn vượt màn hình */
+.flower {
+  position: fixed;
+  top: -30px;
+  font-size: 24px;
+  pointer-events: none;
+  user-select: none;
+  z-index: 3;
+  animation: fall linear forwards;
+}
+
+/* Animation rơi không gây tràn ngang */
+@keyframes fall {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(110vh); }
+}
+

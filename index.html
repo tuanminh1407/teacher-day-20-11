@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thiệp 20/11 tặng Mẹ ❤️</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Nhạc nền -->
+  <audio id="bg-music" src="https://cdn.pixabay.com/audio/2023/09/22/audio_ee1d348c67.mp3" loop></audio>
+
+  <div class="container">
+
+    <!-- Thiệp ở giữa trang -->
+    <div class="card">
+
+      <h1 class="title">Chúc mừng Ngày Nhà giáo Việt Nam</h1>
+      <h2 class="date">20 • 11</h2>
+
+      <h3 class="recipient">Gửi tặng Mẹ yêu – người giáo viên tuyệt vời nhất ❤️</h3>
+
+      <p class="subtitle">Nhấn để xem lời chúc dành riêng cho Mẹ 💌</p>
+
+      <button id="wish-btn" class="btn">🌹 Xem lời chúc</button>
+
+      <!-- Khung lời chúc -->
+      <div id="wish-card" class="hidden message-box">
+        <h2>💖 Lời chúc gửi Mẹ 💖</h2>
+        <p id="wish-message"></p>
+        <button id="replay-btn" class="btn small">🔁 Xem lại</button>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Hiệu ứng -->
+  <canvas id="confetti"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
